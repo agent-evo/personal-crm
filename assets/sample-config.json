@@ -1,0 +1,45 @@
+{
+  "dataDir": "~/.personal-crm/data",
+  
+  "autoLog": {
+    "enabled": false,
+    "platforms": [
+      "telegram",
+      "slack",
+      "discord"
+    ],
+    "excludeUsernames": [
+      "bot",
+      "slackbot",
+      "github",
+      "notifications"
+    ],
+    "excludeChannels": [
+      "C1234EXAMPLE",
+      "-1001234567890"
+    ],
+    "minMessageLength": 10
+  },
+  
+  "reminders": {
+    "defaultFrequency": "monthly",
+    "lookAheadDays": 7,
+    "notificationChannels": [
+      "telegram"
+    ]
+  },
+  
+  "privacy": {
+    "encryptAtRest": false,
+    "redactPatterns": [
+      "\\d{4}-\\d{4}-\\d{4}-\\d{4}",
+      "\\d{3}-\\d{2}-\\d{4}",
+      "\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\b"
+    ]
+  },
+  
+  "search": {
+    "maxResults": 50,
+    "defaultDays": 90
+  }
+}
